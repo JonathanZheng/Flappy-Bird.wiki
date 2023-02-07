@@ -2,7 +2,7 @@
 
 ### 1. Multiplayer flappy bird
 
-- Bird selection `(Between blue, red and yellow) `
+- Bird selection (Between blue, red and yellow)
 - Different game stats for each bird
 > Special abilities?
 
